@@ -1,0 +1,14 @@
+PROJET POWER BI - ANALYSE DES VENTES E-COMMERCE
+
+1) Dézippe ce dossier dans  C:\PowerBI_Projet  (le dossier Data doit être à C:\PowerBI_Projet\Data)
+2) Power BI Desktop : Fichier > Options > Fonctionnalités en préversion > coche
+   "Enregistrer en tant que projet Power BI (.pbip)" et "Format de rapport PBIR" (si présents), puis redémarre.
+3) Double-clic sur Projet_Ventes.pbip  ->  Accueil > Actualiser.
+   Si tu l'as mis ailleurs : Accueil > Transformer les données > Gérer les paramètres > CheminDonnees.
+4) Enregistre sous .pbix : Fichier > Enregistrer sous.
+
+Si le rapport refuse de s'ouvrir : ouvre le dossier Projet_Ventes.SemanticModel seul (modèle + DAX), et refais les pages avec le guide.
+
+Modèle : FactVente (faits) reliée à DimDate, DimProduit, DimClient, DimPays.
+Nettoyage appliqué : factures annulées (C...), quantités/prix <= 0, codes non produit (POST, M, D, BANK CHARGES...),
+doublons exacts retirés. EIRE renommé Ireland (pour la carte). Lignes sans client conservées (CustomerID vide).
